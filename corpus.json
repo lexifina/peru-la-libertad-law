@@ -1,0 +1,21 @@
+{
+ "corpus": "pe/la-libertad/acts",
+ "path": "peru/la-libertad/acts",
+ "acts": 311,
+ "future_branch": "futuro",
+ "publisher": "Gobierno Regional de La Libertad",
+ "name": "La Libertad",
+ "code": "PE-LAL",
+ "language": "es",
+ "coverage": "311 acts, 311 dated versions from 2008-01-12 to 2026-10-30; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2008-01-12",
+ "record_to": "2026-10-31",
+ "checked_on": "2026-10-31",
+ "record_note": "Publisher: Gobierno Regional de La Libertad.",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
